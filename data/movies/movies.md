@@ -47,6 +47,9 @@
 - [x] The Marvels (2023)
 - [x] Deadpool & Wolverine (2024)
 
+## Other Marvel
+- [x] Morbius (2022)
+
 ## TV Series
 - [ ] Daredevil (2015–2018)
 - [ ] Jessica Jones (2015–2019)
@@ -98,3 +101,26 @@
 - [ ] The Departed (2006)
 - [x] Training Day (2001)
 - [x] Parasite (2019)
+
+## Modern Crime / Drama / Action (2022–2025)
+- [ ] The Northman (2022)
+- [ ] Glass Onion: A Knives Out Mystery (2022)
+- [ ] Bullet Train (2022)
+- [ ] Killers of the Flower Moon (2023)
+- [ ] Creed III (2023)
+- [ ] Air (2023)
+- [ ] The Killer (2023)
+- [x] Rebel Ridge (2024)
+- [x] Hit Man (2024)
+- [ ] Emilia Pérez (2024)
+- [ ] Anora (2024)
+- [ ] The Substance (2024)
+- [ ] Speak No Evil (2024)
+- [ ] Roofman (2025)
+- [x] One Battle After Another (2025)
+- [x] War Machine (2026)
+- [x] Tron: Ares (2025)
+
+## Indian / Bollywood
+- [x] Dhurandhar (2025)
+- [x] Dhurandhar: The Revenge (2026)
